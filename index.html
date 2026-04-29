@@ -5,37 +5,33 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Wahaj Raza | Data Engineer & AI Enthusiast</title>
-  <meta content="Data Engineer & AI Enthusiast with 1.5 years of experience in ETL pipelines, AI/ML, and full-stack web development. Currently at Data n Dashboards Limited, Wellington, New Zealand." name="description">
-  <meta content="Data Engineer, Machine Learning, ETL, Python, SQL, JavaScript, TypeScript, LangChain, Snowflake, MongoDB, TensorFlow, Airflow" name="keywords">
+  <title>Wahaj Raza — Data Engineer & AI Systems Developer</title>
+  <meta content="Silver Medalist Data Engineer & AI Systems Developer. Production LLM agents, RAG pipelines, and ETL systems powering 100+ analytics dashboards. NED University 2025 — Highest CGPA in Batch." name="description">
+  <meta content="Wahaj Raza, Data Engineer, AI Systems, LLM Agents, LangChain, LangGraph, RAG, Snowflake, Airflow, NED University, Silver Medalist" name="keywords">
+
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Wahaj Raza — Data Engineer & AI Enthusiast">
-  <meta property="og:description" content="Data Engineer & AI Enthusiast with 1.5 years of experience in ETL pipelines, AI/ML, and full-stack web development. Currently at Data n Dashboards Limited, Wellington, New Zealand.">
+  <meta property="og:title" content="Wahaj Raza — Data Engineer & AI Systems Developer">
+  <meta property="og:description" content="Silver Medalist engineer shipping production LLM agents, RAG pipelines, and ETL systems.">
   <meta property="og:url" content="https://wahaj-raza.github.io/Wahaj-Raza-Resume/">
   <meta property="og:image" content="assets/img/profile.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Wahaj Raza — Data Engineer & AI Enthusiast">
-  <meta name="twitter:description" content="Data Engineer & AI Enthusiast with 1.5 years of experience in ETL pipelines, AI/ML, and full-stack web development.">
-  <meta name="twitter:image" content="assets/img/profile.png">
+
   <!-- Favicons -->
   <link href="assets/img/profile.png" rel="icon">
   <link href="assets/img/profile.png" rel="apple-touch-icon">
+
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', 'Open Sans', 'Raleway', 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
@@ -45,530 +41,632 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Wahaj Raza",
-    "jobTitle": "Data Engineer & AI Enthusiast",
+    "jobTitle": "Data Engineer & AI Systems Developer",
     "url": "https://wahaj-raza.github.io/Wahaj-Raza-Resume/",
     "image": "assets/img/profile.png",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Karachi",
-      "addressCountry": "PK"
-    },
+    "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
     "sameAs": [
       "https://www.linkedin.com/in/wahajraza",
       "https://github.com/Wahaj-Raza"
     ]
   }
   </script>
-
 </head>
 
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"></div>
 
+  <!-- Theme toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
+    <i class="bi bi-sun-fill theme-icon-light"></i>
+  </button>
+
+  <!-- Mobile nav toggle -->
+  <button class="mobile-nav-toggle d-lg-none" aria-label="Open menu">
+    <i class="bi bi-list"></i>
+  </button>
+
+  <!-- ======= Sidebar Navigation ======= -->
+  <header id="header" class="d-flex flex-column">
+    <div class="brand">
+      <span class="brand-mark">WR</span>
+    </div>
     <nav id="navbar" class="navbar nav-menu">
       <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-        <li><a href="#projects" class="nav-link scrollto"><i class="bx bx-code-block"></i> <span>Projects</span></a></li>
-        <li><a href="#achievements" class="nav-link scrollto"><i class="bx bx-trophy"></i> <span>Achievements</span></a></li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+        <li><a href="#hero" class="nav-link scrollto active" data-tooltip="Home"><i class="bx bx-home-alt"></i></a></li>
+        <li><a href="#about" class="nav-link scrollto" data-tooltip="About"><i class="bx bx-user"></i></a></li>
+        <li><a href="#skills" class="nav-link scrollto" data-tooltip="Skills"><i class="bx bx-code-curly"></i></a></li>
+        <li><a href="#resume" class="nav-link scrollto" data-tooltip="Experience"><i class="bx bx-briefcase-alt-2"></i></a></li>
+        <li><a href="#projects" class="nav-link scrollto" data-tooltip="Projects"><i class="bx bx-cube-alt"></i></a></li>
+        <li><a href="#achievements" class="nav-link scrollto" data-tooltip="Awards"><i class="bx bx-trophy"></i></a></li>
+        <li><a href="#contact" class="nav-link scrollto" data-tooltip="Contact"><i class="bx bx-envelope"></i></a></li>
       </ul>
-    </nav><!-- .nav-menu -->
-
-  </header><!-- End Header -->
+    </nav>
+    <div class="nav-socials">
+      <a href="https://github.com/Wahaj-Raza" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+      <a href="https://www.linkedin.com/in/wahajraza/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+    </div>
+  </header>
 
   <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Wahaj Raza</h1>
-      <p>I'm <i><span class="typed" data-typed-items="Data Engineer, AI Enthusiast, ML Engineer, Full-Stack Developer"></span></i></p>
-      <div class="social-links">
-        <a href="https://github.com/Wahaj-Raza" class="google-plus"><i class="fa fa-github" style="font-size:24px"></i></a>
-        <a href="https://www.linkedin.com/in/wahajraza/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-text">
+        <div class="hero-tag" data-aos="fade-down">
+          <span class="pulse-dot"></span>
+          <span>Open to AI / Data Engineering roles</span>
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+          <span class="hero-line">Hi, I'm</span>
+          <span class="hero-line gradient-text">Wahaj Raza</span>
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+          I build <span class="typed" data-typed-items="production LLM agents, RAG pipelines, ETL systems, agentic workflows, AI infrastructure"></span>
+        </p>
+        <p class="hero-bio" data-aos="fade-up" data-aos-delay="300">
+          Silver Medalist engineer (NED University 2025, CGPA 3.967) shipping reliable AI &amp; data infrastructure — production LLM agents, RAG pipelines, and ETL systems that turn complex data into decisions.
+        </p>
+        <div class="hero-marquee" data-aos="fade-up" data-aos-delay="350">
+          <div class="marquee-track">
+            <span><i class="bx bx-bot"></i> LangChain</span>
+            <span><i class="bx bx-network-chart"></i> LangGraph</span>
+            <span><i class="bx bxl-python"></i> Python</span>
+            <span><i class="bx bx-data"></i> Snowflake</span>
+            <span><i class="bx bx-cloud-lightning"></i> Airflow</span>
+            <span><i class="bx bx-search-alt"></i> RAG</span>
+            <span><i class="bx bx-line-chart"></i> LangSmith</span>
+            <span><i class="bx bx-code-curly"></i> FastAPI</span>
+            <!-- repeat for seamless loop -->
+            <span><i class="bx bx-bot"></i> LangChain</span>
+            <span><i class="bx bx-network-chart"></i> LangGraph</span>
+            <span><i class="bx bxl-python"></i> Python</span>
+            <span><i class="bx bx-data"></i> Snowflake</span>
+            <span><i class="bx bx-cloud-lightning"></i> Airflow</span>
+            <span><i class="bx bx-search-alt"></i> RAG</span>
+            <span><i class="bx bx-line-chart"></i> LangSmith</span>
+            <span><i class="bx bx-code-curly"></i> FastAPI</span>
+          </div>
+        </div>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+          <a href="#projects" class="btn-primary scrollto">
+            <span>View My Work</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn-ghost scrollto">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+          <div class="stat">
+            <div class="stat-value"><span class="counter" data-target="3.967" data-decimals="3">0</span><span class="stat-suffix">/4</span></div>
+            <div class="stat-label">CGPA — Top of Batch</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-value"><span class="counter" data-target="2">0</span><span class="stat-suffix">+ yrs</span></div>
+            <div class="stat-label">Industry Experience</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-value">NED</div>
+            <div class="stat-label">Silver Medalist · 2025</div>
+          </div>
+        </div>
       </div>
     </div>
-  </section><!-- End Hero -->
+    <a href="#about" class="scroll-cue scrollto" aria-label="Scroll down">
+      <span class="mouse"><span class="wheel"></span></span>
+      <span class="scroll-text">Scroll</span>
+    </a>
+  </section>
 
   <main id="main">
 
     <!-- ======= About Section ======= -->
     <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>About</h2>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">01 — About</span>
+          <h2>Engineer building the AI &amp; data layer</h2>
         </div>
 
-        <div class="row">
-          <div class="col-lg-4">
-            <img src="assets/img/profile.png" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3>Data Engineer &amp; AI Enthusiast</h3>
-            <p class="lead">Ambitious Data Engineer with 1.5 years of experience designing and optimizing end‑to‑end ETL pipelines, deploying scalable machine‑learning models, and developing responsive web applications.</p>
-            <br>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>LinkedIn:</strong> <span><a href="https://www.linkedin.com/in/wahajraza/" target="_blank">Profile Link</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span><a href="https://github.com/Wahaj-Raza" target="_blank">github.com/Wahaj-Raza</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Karachi, Pakistan</span></li>
-                </ul>
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="profile-card">
+              <div class="profile-image-wrap">
+                <img src="assets/img/profile.png" class="profile-image" alt="Wahaj Raza">
+                <div class="profile-glow"></div>
               </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.E. Computer & Information Systems Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>wahajraza6@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
+              <div class="profile-meta">
+                <div class="meta-row"><i class="bi bi-geo-alt-fill"></i><span>Karachi, Pakistan</span></div>
+                <div class="meta-row"><i class="bi bi-mortarboard-fill"></i><span>NED University, 2025</span></div>
+                <div class="meta-row"><i class="bi bi-briefcase-fill"></i><span>Data n Dashboards (Remote, NZ)</span></div>
+                <div class="meta-row"><i class="bi bi-envelope-fill"></i><span>wahajraza6@gmail.com</span></div>
               </div>
             </div>
-            <p>
-              Graduated with the highest CGPA (3.967/4.00) in my batch from NED University. Currently working as a Data Engineer at Data n Dashboards Limited in Wellington, New Zealand, where I automate ETL workflows with Airflow and Snowflake, cutting data‑processing time for 500+ datasets and powering 100+ real‑time analytics dashboards. I specialize in building AI agents using LangChain and large language models, developing full-stack applications, and creating predictive maintenance systems.
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <h3 class="about-headline">Data Engineer &amp; AI Systems Developer</h3>
+            <p class="about-lead">
+              I ship production LLM agents, RAG pipelines, and ETL systems that turn complex data into decisions. Two years building reliable, observable AI &amp; data infrastructure at <a href="https://datandashboards.com" target="_blank" rel="noopener">Data n Dashboards</a> — automating workflows with Airflow + Snowflake and engineering agents on LangChain &amp; LangGraph.
             </p>
+            <p class="about-body">
+              Graduated as Silver Medalist with the highest CGPA (3.967/4.00) in NED University's Computer &amp; Information Systems Engineering batch of 2021. Passionate about agentic systems, responsible AI, and the engineering rigor that makes them production-ready.
+            </p>
+            <div class="tag-row">
+              <span class="chip"><i class="bx bx-bot"></i> Agentic AI</span>
+              <span class="chip"><i class="bx bx-data"></i> Data Engineering</span>
+              <span class="chip"><i class="bx bx-search-alt"></i> RAG &amp; Retrieval</span>
+              <span class="chip"><i class="bx bx-bar-chart-alt-2"></i> ML &amp; Analytics</span>
+              <span class="chip"><i class="bx bx-shield-quarter"></i> Responsible AI</span>
+            </div>
           </div>
         </div>
 
       </div>
-    </section><!-- End About Section -->
+    </section>
 
-    
     <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
+    <section id="skills" class="skills">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>Skills</h2>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">02 — Stack</span>
+          <h2>Tools I build with</h2>
         </div>
 
-        <!-- Skills Categories -->
-        <div class="row mb-4">
-          <div class="col-12">
-              <div class="skills-categories">
-              <div class="skill-category">
-                <h5><i class="bi bi-code-slash"></i> Programming Languages & Frameworks</h5>
-                <p>Python, SQL, JavaScript, LangChain</p>
-              </div>
-              <div class="skill-category">
-                <h5><i class="bi bi-database"></i> Data & Databases</h5>
-                <p>Snowflake, MongoDB, MySQL, SQL Server, pandas, NumPy</p>
-              </div>
-              <div class="skill-category">
-                <h5><i class="bi bi-robot"></i> Machine Learning</h5>
-                <p>Deep Learning, KD-Tree algorithms, Predictive Modeling, TensorFlow, Agentic AI Frameworks</p>
-              </div>
-              <div class="skill-category">
-                <h5><i class="bi bi-gear"></i> Data Engineering</h5>
-                <p>ETL Design, Data Pipelines, Web Scraping, Apache Airflow, Beautiful Soup</p>
-              </div>
-              <div class="skill-category">
-                <h5><i class="bi bi-bar-chart"></i> Visualization & Tools</h5>
-                <p>Tableau, Jupyter, Git</p>
-              </div>
+        <div class="skills-grid">
+          <div class="skill-card" data-aos="fade-up">
+            <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
+            <h5>Programming &amp; APIs</h5>
+            <div class="skill-tags">
+              <span>Python</span><span>SQL</span><span>FastAPI</span><span>TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="skill-icon"><i class="bi bi-stars"></i></div>
+            <h5>LLMs &amp; Generative AI</h5>
+            <div class="skill-tags">
+              <span>OpenAI APIs</span><span>Hugging Face</span><span>Prompt Engineering</span><span>RAG</span><span>LLM Evaluation</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-icon"><i class="bi bi-diagram-3-fill"></i></div>
+            <h5>Agentic Frameworks</h5>
+            <div class="skill-tags">
+              <span>LangChain</span><span>LangGraph</span><span>Tool Calling</span><span>Multi-Agent</span><span>Memory &amp; Orchestration</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="skill-icon"><i class="bi bi-server"></i></div>
+            <h5>Data Engineering &amp; MLOps</h5>
+            <div class="skill-tags">
+              <span>Snowflake</span><span>Apache Airflow</span><span>ETL Pipelines</span><span>Tableau Prep</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-icon"><i class="bi bi-window-stack"></i></div>
+            <h5>Web &amp; Databases</h5>
+            <div class="skill-tags">
+              <span>Next.js</span><span>TypeScript</span><span>FastAPI</span><span>MySQL</span><span>MongoDB</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="skill-icon"><i class="bi bi-activity"></i></div>
+            <h5>Monitoring &amp; Reliability</h5>
+            <div class="skill-tags">
+              <span>LangSmith</span><span>Logging</span><span>Model Evaluation</span><span>Error Analysis</span><span>Responsible AI</span>
             </div>
           </div>
         </div>
 
-
       </div>
-    </section><!-- End Skills Section -->
+    </section>
 
-    <!-- ======= Resume Section ======= -->
+    <!-- ======= Resume / Experience Section ======= -->
     <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>Resume</h2>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">03 — Journey</span>
+          <h2>Experience &amp; Education</h2>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Wahaj Raza</h4>
-              <p><em>Ambitious Data Engineer with 1.5 years of experience designing and optimizing end‑to‑end ETL pipelines, deploying scalable machine‑learning models, and developing responsive web applications. Graduated with a B.E. in Computer and Information Systems Engineering (CGPA 3.967/4.00 - Highest CGPA in Batch) from NED University, 2025.</em></p>
-              <ul>
-                <li>Karachi, Pakistan</li>
-                <li><a href="https://www.linkedin.com/in/wahajraza/" target="_blank">LinkedIn Profile</a></li>
-                <li><a href="https://github.com/Wahaj-Raza" target="_blank">GitHub Profile</a></li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelor of Engineering</h4>
-              <h5>August 2025</h5>
-              <p><em>NED University of Engineering & Technology, Karachi, Pakistan</em></p>
-              <p><strong>Computer & Information Systems Engineering</strong></p>
-              <ul>
-                <li><strong>CGPA:</strong> 3.967/4.00 (Highest CGPA in Batch 2021)</li>
-                <li><strong>Coursework:</strong>
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <h3 class="resume-title" data-aos="fade-up"><i class="bi bi-briefcase-fill"></i> Professional Experience</h3>
+            <div class="timeline">
+              <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-date">Sep 2024 — Present</span>
+                    <span class="timeline-loc">Wellington, NZ · Remote</span>
+                  </div>
+                  <h4>Data Engineer</h4>
+                  <p class="timeline-org">Data n Dashboards Limited</p>
                   <ul>
-                    <li><strong>AI/ML:</strong> Artificial Intelligence, Machine Learning, Computer Vision, Computer System Security</li>
-                    <li><strong>Systems:</strong> Operating Systems, Distributed Computing, Computer Architecture, Microprocessor Design, Computer Networks, Software Engineering, Database Management Systems</li>
-                    <li><strong>Mathematics &amp; Signals:</strong> Probability &amp; Statistics, Linear Algebra, Numerical Methods, Digital Signal Processing, Signals &amp; Systems</li>
+                    <li>Automated ETL workflows with <strong>Apache Airflow + Snowflake</strong>, cutting data-processing time ~40% across 500+ datasets and sustaining 100+ real-time analytics dashboards.</li>
+                    <li>Designed modular, reusable pipeline components that reduced new-client onboarding time by <strong>30%</strong>.</li>
+                    <li>Built <strong>LangChain</strong> LLM agents integrating OpenAI-style APIs for document querying, structured outputs, and end-to-end workflow automation.</li>
+                    <li>Shipped production <strong>RAG pipelines</strong> combining vector search, embeddings, and grounding strategies — measurably reducing hallucination rates.</li>
+                    <li>Implemented full observability with <strong>LangSmith</strong> tracing, evaluation, and debugging for multi-agent workflows.</li>
                   </ul>
-                </li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Intermediate in Pre‑Engineering</h4>
-              <h5>August 2021</h5>
-              <p><em>Adamjee Govt Science College, Karachi, Pakistan</em></p>
-              <ul>
-                <li><strong>Percentage:</strong> 96% (Among top 5)</li>
-                <li>Participated in various extracurricular activities</li>
-              </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-date">Apr 2024 — Sep 2024</span>
+                    <span class="timeline-loc">Remote</span>
+                  </div>
+                  <h4>Trainee ETL Developer</h4>
+                  <p class="timeline-org">Data n Dashboards Limited</p>
+                  <ul>
+                    <li>Consolidated disparate client data sources using <strong>pandas + SQL</strong>, improving downstream accuracy and enabling reliable business reporting.</li>
+                    <li>Delivered unit-tested transformation scripts that reduced pipeline errors and accelerated reporting cycles.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-date">Dec 2023 — Apr 2024</span>
+                    <span class="timeline-loc">Remote</span>
+                  </div>
+                  <h4>Data ETL Intern</h4>
+                  <p class="timeline-org">Data n Dashboards Limited</p>
+                  <ul>
+                    <li>Contributed to end-to-end ETL using <strong>Python + Tableau Prep</strong>, accelerating processing across 1,200+ datasets.</li>
+                    <li>Documented schemas and pipeline workflows, improving team collaboration and onboarding efficiency.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Data Engineer</h4>
-              <h5>September 2024 – Present</h5>
-              <p><em>Data n Dashboards Limited, Wellington, New Zealand</em></p>
-              <ul>
-                <li>Automated ETL workflows with Airflow and Snowflake, cutting data‑processing time for 500+ datasets and powering 100+ real‑time analytics dashboards</li>
-                <li>Developed modular pipelines, reducing client onboarding costs through rapid integration</li>
-              <li>Built Python, LangChain-based AI agents using large language models (LLMs) for a project</li>
-              </ul>
+
+          <div class="col-lg-5">
+            <h3 class="resume-title" data-aos="fade-up"><i class="bi bi-mortarboard-fill"></i> Education</h3>
+            <div class="timeline">
+              <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-date">Aug 2021 — Aug 2025</span>
+                  </div>
+                  <h4>B.E. Computer &amp; Information Systems Engineering</h4>
+                  <p class="timeline-org">NED University of Engineering &amp; Technology</p>
+                  <p class="badge-row">
+                    <span class="badge-soft badge-gold"><i class="bi bi-trophy-fill"></i> CGPA 3.967 — Highest in Batch</span>
+                  </p>
+                  <ul class="course-list">
+                    <li><strong>AI/ML:</strong> Artificial Intelligence, Machine Learning, Computer Vision, Computer System Security</li>
+                    <li><strong>Systems:</strong> OS, Distributed Computing, Architecture, Networks, SWE, DBMS</li>
+                    <li><strong>Math:</strong> Probability &amp; Stats, Linear Algebra, Numerical Methods, DSP</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-date">2019 — 2021</span>
+                  </div>
+                  <h4>Intermediate — Pre-Engineering</h4>
+                  <p class="timeline-org">Adamjee Govt. Science College</p>
+                  <p class="badge-row">
+                    <span class="badge-soft"><i class="bi bi-star-fill"></i> 96% — Top 5 in Karachi</span>
+                  </p>
+                </div>
+              </div>
             </div>
-            <div class="resume-item">
-              <h4>Trainee ETL Developer</h4>
-              <h5>April 2024 – September 2024</h5>
-              <p><em>Data n Dashboards Limited, Wellington, New Zealand</em></p>
-              <ul>
-                <li>Consolidated disparate data sources via pandas and SQL, improving data accuracy for businesses</li>
-                <li>Implemented unit‑tested transformation scripts, enabling reliable data reporting</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Data ETL Intern</h4>
-              <h5>December 2023 – April 2024</h5>
-              <p><em>Data n Dashboards Limited, Wellington, New Zealand</em></p>
-              <ul>
-                <li>Assisted in end‑to‑end ETL processes using Python and Tableau Prep, accelerating data ETL Process for 1200+ datasets</li>
-                <li>Documented schemas and workflows for seamless team collaboration</li>
-              </ul>
+
+            <h3 class="resume-title mt-5" data-aos="fade-up"><i class="bi bi-translate"></i> Languages</h3>
+            <div class="lang-card" data-aos="fade-up">
+              <div class="lang-row">
+                <span>English</span>
+                <span class="lang-level">IELTS Academic · CEFR C1</span>
+              </div>
             </div>
           </div>
         </div>
 
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
     <!-- ======= Projects Section ======= -->
     <section id="projects" class="projects">
-      <div class="container" data-aos="fade-up">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>Projects</h2>
-          <p>Showcasing my technical expertise through innovative projects in AI, machine learning, and full-stack development.</p>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">04 — Selected Work</span>
+          <h2>Projects I've shipped</h2>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6 mb-4">
-            <div class="project-card">
-              <div class="project-header">
-                <h4><i class="bi bi-cpu"></i> Smart Asset Tracking & Predictive Maintenance</h4>
-                <span class="project-date">Sep 2024 – Present</span>
-              </div>
-              <p class="project-company">NED University & Ephlux - Final Year Research Project</p>
-              <ul>
-                <li>Leading the development of an AI-powered system for Flight Catering to reduce vehicle downtime using IoT sensors, real-time telemetry, and predictive maintenance models</li>
-                <li>Integrated with ERP via Ephlux's Swift platform to automate work orders and streamline fleet operations</li>
-                <li>Built cloud-based data pipelines, dashboards, and alert systems for proactive decision-making</li>
-              </ul>
-              <p><a href="https://drive.google.com/file/d/1veVYqR7AIvga8oEfbTZqs0Y0szCYjacd/view?usp=sharing" target="_blank" rel="noopener">Project link →</a></p>
-              <div class="project-tech">
-                <span class="tech-tag">IoT</span>
-                <span class="tech-tag">AI/ML</span>
-                <span class="tech-tag">Cloud</span>
-                <span class="tech-tag">ERP Integration</span>
-              </div>
-            </div>
-          </div>
+        <div class="project-grid">
 
-          <div class="col-lg-6 mb-4">
-            <div class="project-card">
-              <div class="project-header">
-                <h4><i class="bi bi-chat-dots"></i> DevOverflow: Interactive Dev Community</h4>
-                <span class="project-date">October 2023 – January 2024</span>
+          <article class="project-card tilt" data-aos="fade-up">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon"><i class="bi bi-cpu-fill"></i></div>
+                <span class="project-date">Sep 2024 — May 2025</span>
               </div>
-              <p class="project-company">NED University - Software Engineering Course Project</p>
-              <ul>
-                <li>Designed and implemented a full-stack platform (Next.js, TypeScript, MongoDB) integrating LLM-based auto‑response agents</li>
-                <li>Conducted user research and usability testing for evaluating model relevance and performance</li>
-                <li>Explored the integration of vector-based semantic search and conversational AI in developer platforms</li>
-              </ul>
-              <p><a href="https://www.linkedin.com/posts/wahajraza_ai-machinelearning-healthcaretech-activity-7298326993119436802-G3lU?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAADsQ9CwBMwap0c9BnW0rBoEoSZ6Vnr8uN_8" target="_blank" rel="noopener">Post link →</a></p>
+              <h4>Smart Asset Tracking &amp; Predictive Maintenance</h4>
+              <p class="project-org">NED University × Ephlux · Final Year Research</p>
+              <p class="project-desc">
+                AI-powered IoT fleet management for flight catering. Built real-time telemetry, predictive maintenance models, and ERP work-order automation via Ephlux's Swift platform.
+              </p>
               <div class="project-tech">
-                <span class="tech-tag">Next.js</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">LLM</span>
+                <span>IoT</span><span>Predictive ML</span><span>Cloud Pipelines</span><span>ERP</span>
               </div>
+              <a href="https://drive.google.com/file/d/1veVYqR7AIvga8oEfbTZqs0Y0szCYjacd/view?usp=sharing" target="_blank" rel="noopener" class="project-link">
+                View Project <i class="bi bi-arrow-up-right"></i>
+              </a>
             </div>
-          </div>
+          </article>
 
-          <div class="col-lg-6 mb-4">
-            <div class="project-card">
-              <div class="project-header">
-                <h4><i class="bi bi-house"></i> Karachi House Price Predictor</h4>
-                <span class="project-date">April 2023 – May 2023</span>
+          <article class="project-card tilt" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon"><i class="bi bi-chat-square-dots-fill"></i></div>
+                <span class="project-date">Oct 2023 — Jan 2024</span>
               </div>
-              <p class="project-company">Personal Project</p>
-              <ul>
-                <li>Developed a machine learning model using KD-Tree to predict real estate prices in Karachi</li>
-                <li>Achieved 90% prediction accuracy and deployed the model as a public web application</li>
-                <li>Focused on spatial data indexing, feature engineering, and evaluation metrics</li>
-              </ul>
-              <p><a href="https://www.linkedin.com/posts/wahajraza_machinelearning-datascience-housepriceprediction-activity-7054504601454034944-g8-S?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAADsQ9CwBMwap0c9BnW0rBoEoSZ6Vnr8uN_8" target="_blank" rel="noopener">Post link →</a></p>
+              <h4>DevOverflow — Interactive Dev Community</h4>
+              <p class="project-org">Software Engineering Course Project</p>
+              <p class="project-desc">
+                Stack Overflow-style Q&amp;A platform on Next.js, MongoDB, and TypeScript with AI-powered answer generation, instant full-text search, and conversational AI.
+              </p>
               <div class="project-tech">
-                <span class="tech-tag">KD-Tree</span>
-                <span class="tech-tag">Machine Learning</span>
-                <span class="tech-tag">Web App</span>
-                <span class="tech-tag">90% Accuracy</span>
+                <span>Next.js</span><span>TypeScript</span><span>MongoDB</span><span>LLM</span>
               </div>
+              <a href="https://www.linkedin.com/posts/wahajraza_ai-machinelearning-healthcaretech-activity-7298326993119436802-G3lU" target="_blank" rel="noopener" class="project-link">
+                View Post <i class="bi bi-arrow-up-right"></i>
+              </a>
             </div>
-          </div>
+          </article>
 
-          <div class="col-lg-6 mb-4">
-            <div class="project-card">
-              <div class="project-header">
-                <h4><i class="bi bi-airplane"></i> Sky Schema: Airline Management System</h4>
-                <span class="project-date">April 2023 – July 2023</span>
+          <article class="project-card tilt" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon"><i class="bi bi-house-fill"></i></div>
+                <span class="project-date">Apr — May 2023</span>
               </div>
-              <p class="project-company">NED University - DBMS Course Project</p>
-              <ul>
-                <li>Designed a normalized relational schema in MySQL simulating operations for airline bookings and management</li>
-                <li>Focused on query optimization, schema design, and scalability for transactional systems</li>
-              </ul>
-              <p><a href="https://drive.google.com/file/d/1klmY50k49g9SKyiUZgdchNyBKG_KMEiY/view?usp=sharing" target="_blank" rel="noopener">Report link →</a></p>
+              <h4>Karachi House Price Predictor</h4>
+              <p class="project-org">Personal Project · 500+ active users</p>
+              <p class="project-desc">
+                KD-Tree based ML model for real-estate valuation hitting <strong>90% accuracy</strong>, deployed as a public web service. Focused on spatial indexing &amp; feature engineering.
+              </p>
               <div class="project-tech">
-                <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">Database Design</span>
-                <span class="tech-tag">Query Optimization</span>
+                <span>KD-Tree</span><span>ML</span><span>Web App</span><span>90% Accuracy</span>
               </div>
+              <a href="https://www.linkedin.com/posts/wahajraza_machinelearning-datascience-housepriceprediction-activity-7054504601454034944-g8-S" target="_blank" rel="noopener" class="project-link">
+                View Post <i class="bi bi-arrow-up-right"></i>
+              </a>
             </div>
-          </div>
-        <div class="col-lg-6 mb-4">
-            <div class="project-card">
-              <div class="project-header">
-                <h4><i class="bi bi-graph-up"></i> PSL Win Predictor &amp; Analysis</h4>
-                <span class="project-date">January 2023 – February 2023</span>
+          </article>
+
+          <article class="project-card tilt" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                <span class="project-date">Jan — Feb 2023</span>
               </div>
-              <p class="project-company">Personal Project</p>
-              <ul>
-                <li>Developed a Python ML model forecasting cricket outcomes with 88% accuracy.</li>
-              </ul>
-              <p><a href="https://www.linkedin.com/posts/wahajraza_insights-from-eda-activity-7035980539064926208-4IBl?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAADsQ9CwBMwap0c9BnW0rBoEoSZ6Vnr8uN_8" target="_blank" rel="noopener">Post link →</a></p>
+              <h4>PSL Win Predictor &amp; Analysis</h4>
+              <p class="project-org">Personal Project</p>
+              <p class="project-desc">
+                Python ML model forecasting PSL cricket outcomes with <strong>88% accuracy</strong> using historical batting, bowling, and venue features.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>ML</span><span>EDA</span><span>88% Accuracy</span>
+              </div>
+              <a href="https://www.linkedin.com/posts/wahajraza_insights-from-eda-activity-7035980539064926208-4IBl" target="_blank" rel="noopener" class="project-link">
+                View Post <i class="bi bi-arrow-up-right"></i>
+              </a>
             </div>
-          </div>
+          </article>
+
+          <article class="project-card tilt" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card-inner">
+              <div class="project-top">
+                <div class="project-icon"><i class="bi bi-airplane-fill"></i></div>
+                <span class="project-date">Apr — Jul 2023</span>
+              </div>
+              <h4>Sky Schema — Airline Management</h4>
+              <p class="project-org">DBMS Course Project · NED University</p>
+              <p class="project-desc">
+                Designed a normalized relational MySQL database for airline bookings, fleet management, and operational reporting with query optimization.
+              </p>
+              <div class="project-tech">
+                <span>MySQL</span><span>Schema Design</span><span>Query Optimization</span>
+              </div>
+              <a href="https://drive.google.com/file/d/1klmY50k49g9SKyiUZgdchNyBKG_KMEiY/view?usp=sharing" target="_blank" rel="noopener" class="project-link">
+                View Report <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
         </div>
 
       </div>
-    </section><!-- End Projects Section -->
+    </section>
 
     <!-- ======= Achievements Section ======= -->
-    <section id="achievements" class="achievements section-bg">
-      <div class="container" data-aos="fade-up">
+    <section id="achievements" class="achievements">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>Honors & Certifications</h2>
-          <p>Recognition for academic excellence and professional achievements in data science and engineering.</p>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">05 — Recognition</span>
+          <h2>Honors &amp; Certifications</h2>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-trophy"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>Silver Medalist – Computer Systems Engineering Department</h4>
-                <p class="achievement-org">NED University · 2025</p>
-                <p>Scored highest CGPA in the Computer &amp; Information Systems Engineering department Batch 2021.</p>
-              </div>
+        <div class="achievement-grid">
+
+          <div class="achievement-card" data-aos="fade-up">
+            <div class="achievement-icon"><i class="bi bi-trophy-fill"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2025</span>
+              <h4>Silver Medalist — Highest CGPA</h4>
+              <p>Computer &amp; Information Systems Engineering, NED University · Batch 2021</p>
             </div>
           </div>
 
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-award"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>Full Merit-Based Academic Scholarship</h4>
-                <p class="achievement-org">NED University · 2021 – 2025</p>
-                <p>Awarded a four-year scholarship covering 100% tuition for academic excellence.</p>
-              </div>
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="achievement-icon"><i class="bi bi-award-fill"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2021–25</span>
+              <h4>Full Merit Academic Scholarship</h4>
+              <p>4 years · 100% tuition · NED University</p>
             </div>
           </div>
 
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-medal"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>2nd Place – AI Fest 4.0 Data Science Competition</h4>
-                <p class="achievement-org">Karachi, Pakistan · 2023</p>
-                <p>Developed a high-accuracy machine learning model in a city-level competition, securing 2nd place.</p>
-                <p><a href="https://www.linkedin.com/posts/wahajraza_dataanalysis-machinelearning-aifest-activity-7095679156260081664-3QLE?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAADsQ9CwBMwap0c9BnW0rBoEoSZ6Vnr8uN_8" target="_blank" rel="noopener">Post link →</a></p>
-              </div>
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="achievement-icon"><i class="bi bi-medal-fill"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2023</span>
+              <h4>2nd Place — AI Fest 4.0</h4>
+              <p>Data Science Competition · Karachi, Pakistan</p>
+              <a href="https://www.linkedin.com/posts/wahajraza_dataanalysis-machinelearning-aifest-activity-7095679156260081664-3QLE" target="_blank" rel="noopener">View post <i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
 
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-star"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>Kaggle Notebook Expert (Top 2%)</h4>
-                <p class="achievement-org">Kaggle · 2023</p>
-                <p>Achieved “Expert” rank with 40+ published notebooks and 400+ upvotes for impactful data science contributions.</p>
-              </div>
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="achievement-icon"><i class="bi bi-stars"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2023</span>
+              <h4>Kaggle Notebook Expert — Top 2%</h4>
+              <p>40+ notebooks · 400+ upvotes</p>
             </div>
           </div>
 
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-patch-check"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>IBM Data Science Professional Certificate</h4>
-                <p class="achievement-org">IBM / Coursera · 2023</p>
-                <p><a href="https://www.coursera.org/account/accomplishments/professional-cert/TL6MDMMBZK7Q?utm_source=link&amp;utm_medium=certificate&amp;utm_content=cert_image&amp;utm_campaign=pdf_header_button&amp;utm_product=prof" target="_blank" rel="noopener">Certificate →</a></p>
-              </div>
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="achievement-icon"><i class="bi bi-patch-check-fill"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2023</span>
+              <h4>IBM Data Science Professional</h4>
+              <p>IBM / Coursera Certificate</p>
+              <a href="https://www.coursera.org/account/accomplishments/professional-cert/TL6MDMMBZK7Q" target="_blank" rel="noopener">Certificate <i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
 
-          <div class="col-lg-6 mb-4">
-            <div class="achievement-card">
-              <div class="achievement-icon">
-                <i class="bi bi-clipboard-data"></i>
-              </div>
-              <div class="achievement-content">
-                <h4>Certified: Associate Data Scientist</h4>
-                <p class="achievement-org">DataCamp · 2023</p>
-                <p><a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/b3d53125d0820c4fa85dbc2f9e615c0dcbf12dcb" target="_blank" rel="noopener">Certificate →</a></p>
-              </div>
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="achievement-icon"><i class="bi bi-clipboard-data-fill"></i></div>
+            <div class="achievement-body">
+              <span class="achievement-year">2023</span>
+              <h4>Associate Data Scientist</h4>
+              <p>DataCamp Certification</p>
+              <a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/b3d53125d0820c4fa85dbc2f9e615c0dcbf12dcb" target="_blank" rel="noopener">Certificate <i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
+
         </div>
 
       </div>
-    </section><!-- End Achievements Section -->
+    </section>
 
-    
     <!-- ======= Contact Section ======= -->
     <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
+      <div class="container">
 
-        <div class="section-title">
-          <h2>Contact</h2>
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-eyebrow">06 — Connect</span>
+          <h2>Let's build something</h2>
+          <p class="section-sub">Open to AI/Data Engineering roles and interesting collaborations.</p>
         </div>
 
-        <div class="row mt-1">
-
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Karachi, Pakistan</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>wahajraza6@gmail.com</p>
-              </div>
-
-              <div class="linkedin">
-                <i class="bx bxl-linkedin"></i>
-                <h4>LinkedIn:</h4>
-                <p><a href="https://www.linkedin.com/in/wahajraza/" target="_blank" rel="noopener">linkedin.com/wahajraza</a></p>
-              </div>
-
+        <div class="contact-grid">
+          <a href="mailto:wahajraza6@gmail.com" class="contact-card" data-aos="fade-up">
+            <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div class="contact-body">
+              <span class="contact-label">Email</span>
+              <h4>wahajraza6@gmail.com</h4>
+              <p>Drop a message anytime</p>
             </div>
+            <i class="bi bi-arrow-up-right contact-arrow"></i>
+          </a>
 
+          <a href="https://www.linkedin.com/in/wahajraza/" target="_blank" rel="noopener" class="contact-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="contact-icon"><i class="bi bi-linkedin"></i></div>
+            <div class="contact-body">
+              <span class="contact-label">LinkedIn</span>
+              <h4>linkedin.com/in/wahajraza</h4>
+              <p>Connect &amp; chat</p>
+            </div>
+            <i class="bi bi-arrow-up-right contact-arrow"></i>
+          </a>
+
+          <a href="https://github.com/Wahaj-Raza" target="_blank" rel="noopener" class="contact-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-icon"><i class="bi bi-github"></i></div>
+            <div class="contact-body">
+              <span class="contact-label">GitHub</span>
+              <h4>github.com/Wahaj-Raza</h4>
+              <p>See the code</p>
+            </div>
+            <i class="bi bi-arrow-up-right contact-arrow"></i>
+          </a>
+
+          <div class="contact-card contact-location" data-aos="fade-up" data-aos-delay="150">
+            <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="contact-body">
+              <span class="contact-label">Based in</span>
+              <h4>Karachi, Pakistan</h4>
+              <p>Open to Remote · Global</p>
+            </div>
           </div>
-
-          <div class="col-lg-8 mt-5 mt-lg-0">
-
-            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
-                </div>
-              </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-
-          </div>
-
         </div>
 
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-  </main><!-- End #main -->
+  </main>
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
     <div class="container">
-      <h3>Wahaj Raza</h3>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/wahajraza/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/Wahaj-Raza" class="google-plus"><i class="fa fa-github" style="font-size:24px"></i></a>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="brand-mark">WR</span>
+          <span>Wahaj Raza</span>
+        </div>
+        <div class="footer-links">
+          <a href="#hero" class="scrollto">Home</a>
+          <a href="#about" class="scrollto">About</a>
+          <a href="#projects" class="scrollto">Projects</a>
+          <a href="#contact" class="scrollto">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/wahajraza/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/Wahaj-Raza" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="mailto:wahajraza6@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+        </div>
       </div>
-      <div class="copyright">
-        &copy; Copyright <strong><span>Wahaj Raza</span></strong>. All Rights Reserved
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Wahaj Raza. Crafted with care.</span>
       </div>
-      
     </div>
-  </footer><!-- End Footer -->
+  </footer>
 
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#hero" class="back-to-top scrollto d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
 
 </body>
-
 </html>
